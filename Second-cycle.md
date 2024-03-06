@@ -1,5 +1,9 @@
 # Analyze
-we re-analyzed the project and then distributed the task. 
+we re-analyzed the project, created a team canvas, and then distributed the task. 
+
+> team-canvas
+
+task
 
 # Otnwerp
 
